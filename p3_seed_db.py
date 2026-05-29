@@ -76,5 +76,4 @@ def ingest_data():
 
     print("Ingesta exitosa")
 
-
 ingest_data()
